@@ -9,22 +9,20 @@ Format of Images can be a folder containing images, one tiff file or one other i
 
 ### Training Images
 Training images should be fluorescent images of embryos and corresponding to labeled images.  
-The images can be color images or grayscale images.
-Refer example to ```CSML/data/folder_train/example_train.png```
+The images can be color images or grayscale images. Refer example to ```CSML/data/folder_train/example_train.png```.
+
 
 <img src="https://github.com/RickyOta/CSML/wiki/Images/example_train.png" width="256px">
 
 ### Labeled Images
 Labeled images should be contoured binary images of training images. Only completely surrounded regions are used.  
-The images should be binary images.
-Refer example to ```CSML/data/folder_label/example_label.png```
+The images should be binary images. Refer example to ```CSML/data/folder_label/example_label.png```.
 
 <img src="https://github.com/RickyOta/CSML/wiki/Images/example_label.png" width="256px">
 
 ### Inference Images
 Inference images should be fluorescent images of embryos like training images. Inference Images whose segmented images you want are set.
-The images can be color images or grayscale images.
-Refer example to ```CSML/data/folder_label/example_infer.png```
+The images can be color images or grayscale images. Refer example to ```CSML/data/folder_label/example_infer.png```.
 
 <img src="https://github.com/RickyOta/CSML/wiki/Images/example_infer.png" width="256px">
 
@@ -36,15 +34,23 @@ Download from [Releases](https://github.com/RickyOta/CSML/releases).
 ### Usage
 1. Launch CSML.exe.
 1. Train model (only for the first time).
-	1. Drag & Drop the images file and the corresponding binary images file. Tiff files can be used for two or more images.
+	1. Drag & Drop the images file and the corresponding binary images file.  
+	1. Specify name of model.
 	1. Adjust the parameters if you want.
-	1. Press "Train" button.
+	1. Press "Start Training" button.
 1. Infer images.
-	1. Drag & Drop the images file which you want to segment.
-	1. Select output folder.
+	1. Drag & Drop the images file which you want to segment. 
+	1. Select the model which you want to use.
 	1. Adjust the parameters if you want.
-	1. Press "Infer" button.
+	1. Select output folder.
+	1. Press "Start Infering" button.
 1. Get segmented images file in output folder.
+
+### Notes
+
+- Click "Run with Example" to use examples.
+- Format of Images can be a folder containing images, one tiff file or one other image file.  
+- Accuracy displayed in model list is dot accuracy.
 
 ## CSML Codes
 Please refer to this section if you want to run the codes directly.
