@@ -9,22 +9,20 @@ Format of Images can be a folder containing images, one tiff file or one other i
 
 ### Training Images
 Training images should be fluorescent images of embryos and corresponding to labeled images.  
-The images can be color images or grayscale images.
-Refer example to ```CSML/data/folder_train/example_train.png```.
+The images can be color images or grayscale images. Refer example to ```CSML/data/folder_train/example_train.png```.
+
 
 <img src="https://github.com/RickyOta/CSML/wiki/Images/example_train.png" width="256px">
 
 ### Labeled Images
 Labeled images should be contoured binary images of training images. Only completely surrounded regions are used.  
-The images should be binary images.
-Refer example to ```CSML/data/folder_label/example_label.png```.
+The images should be binary images. Refer example to ```CSML/data/folder_label/example_label.png```.
 
 <img src="https://github.com/RickyOta/CSML/wiki/Images/example_label.png" width="256px">
 
 ### Inference Images
 Inference images should be fluorescent images of embryos like training images. Inference Images whose segmented images you want are set.
-The images can be color images or grayscale images.
-Refer example to ```CSML/data/folder_label/example_infer.png```.
+The images can be color images or grayscale images. Refer example to ```CSML/data/folder_label/example_infer.png```.
 
 <img src="https://github.com/RickyOta/CSML/wiki/Images/example_infer.png" width="256px">
 
