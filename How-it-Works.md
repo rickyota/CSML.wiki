@@ -16,15 +16,15 @@ Images obtained by [preprocessing](https://github.com/rickyota/CSML/wiki/How-it-
 
 ### Parameters for training
 1. N_train  
-	Number of training images. Basically, the more, the better, but too large number leads overfitting and takes long time.
+	Number of training images. Basically, the more, the better, but too large number leads overfitting and takes long time. Default is 20,000.
 2. N_test  
 	Number of testing images.
 3. batchsize  
-	Number of batch for classifier.
+	Number of batch for classifier. 
 4. N_epoch  
 	Number of epochs. 
 5. Height, Width  
-	Height and Width of images cut out for input of classifier.
+	Height and Width of images cut out for input of classifier. Default is (64,64).
 
 
 
@@ -34,11 +34,9 @@ Images obtained by [preprocessing](https://github.com/rickyota/CSML/wiki/How-it-
 
 ### Parameters for inference
 1. Threshold of discard  
-	Area of isolated part to be discarded.
-2. Width of dilation  
-	Px width of dilation.
-3. Threshold of filling  
-	Area of cavity to be filled.
+	Area of isolated part to be discarded. Default is 100.
+2. Width of closing  
+	Px width of closing. Default is 1.
 
 
 ## Preprocessing
