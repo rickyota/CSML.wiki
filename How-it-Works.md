@@ -1,18 +1,18 @@
 ## Contents
-- [Overview](https://github.com/RickyOta/CSML/wiki/How-it-Works#overview)
-- [Training Step](https://github.com/RickyOta/CSML/wiki/How-it-Works#training-step)
-- [Inference Step](https://github.com/RickyOta/CSML/wiki/How-it-Works#inference-step)
-- [Preprocessing](https://github.com/RickyOta/CSML/wiki/How-it-Works#preprocessing)
-- [FCN Classifier](https://github.com/RickyOta/CSML/wiki/How-it-Works#fcn-classifier)
-- [Postprocessing](https://github.com/RickyOta/CSML/wiki/How-it-Works#postprocessing)
+- [Overview](https://github.com/rickyota/CSML/wiki/How-it-Works#overview)
+- [Training Step](https://github.com/rickyota/CSML/wiki/How-it-Works#training-step)
+- [Inference Step](https://github.com/rickyota/CSML/wiki/How-it-Works#inference-step)
+- [Preprocessing](https://github.com/rickyota/CSML/wiki/How-it-Works#preprocessing)
+- [FCN Classifier](https://github.com/rickyota/CSML/wiki/How-it-Works#fcn-classifier)
+- [Postprocessing](https://github.com/rickyota/CSML/wiki/How-it-Works#postprocessing)
 
 ## Overview
 There are two steps in CSML, training step and inference step.  In training step, classifier is trained. In inference step, segmention images are returned.
 
 
 ## Training Step
-In training step, [FCN Classifier](https://github.com/RickyOta/CSML/wiki/How-it-Works#fcn-classifier) is trained based on training images and labeled images.  
-Images obtained by [preprocessing](https://github.com/RickyOta/CSML/wiki/How-it-Works#preprocessing) are used as input of classifier.
+In training step, [FCN Classifier](https://github.com/rickyota/CSML/wiki/How-it-Works#fcn-classifier) is trained based on training images and labeled images.  
+Images obtained by [preprocessing](https://github.com/rickyota/CSML/wiki/How-it-Works#preprocessing) are used as input of classifier.
 
 ### Parameters for training
 1. N_train  
@@ -30,7 +30,7 @@ Images obtained by [preprocessing](https://github.com/RickyOta/CSML/wiki/How-it-
 
 ## Inference Step
 In inference, whole segmentation images are returned.  
-Images obtained by [preprocessing](https://github.com/RickyOta/CSML/wiki/How-it-Works#preprocessing) are used as input of classifier. Whole segmentation images are obtained by [postprocessing](https://github.com/RickyOta/CSML/wiki/How-it-Works#postprocessing) of inferred small images returned by classifier.
+Images obtained by [preprocessing](https://github.com/rickyota/CSML/wiki/How-it-Works#preprocessing) are used as input of classifier. Whole segmentation images are obtained by [postprocessing](https://github.com/rickyota/CSML/wiki/How-it-Works#postprocessing) of inferred small images returned by classifier.
 
 ### Parameters for inference
 1. Threshold of discard  
@@ -56,7 +56,7 @@ The FCN Classifier consists of
 6. convolutional layer  
 7. deconvolutional layer  
 
-<img src="https://github.com/RickyOta/CSML/wiki/Images/classifier_visual.png">
+<img src="https://github.com/rickyota/CSML/wiki/image/classifier_visual.png">
 
 ## Postprocessing
 By postprocessing, whole segmentation images are returned.  

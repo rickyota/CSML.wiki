@@ -1,7 +1,7 @@
 ## Contents
-- [Images](https://github.com/RickyOta/CSML/wiki/How-to-Use#images)
-- [CSML Application](https://github.com/RickyOta/CSML/wiki/How-to-Use#csml-application)
-- [CSML Codes](https://github.com/RickyOta/CSML/wiki/How-to-Use#csml-codes)
+- [Images](https://github.com/rickyota/CSML/wiki/How-to-Use#images)
+- [CSML Application](https://github.com/rickyota/CSML/wiki/How-to-Use#csml-application)
+- [CSML Codes](https://github.com/rickyota/CSML/wiki/How-to-Use#csml-codes)
 
 ## Images
 You have to prepare 3 kinds of images, training images, labeled images and inference images. Training Images and Labeled images are used to optimize classifier. Segmented Images of inference images are returned.  
@@ -12,24 +12,24 @@ Training images should be fluorescent images of embryos and corresponding to lab
 The images can be color images or grayscale images. Refer example to ```CSML/data/folder_train/example_train.png```.
 
 
-<img src="https://github.com/RickyOta/CSML/wiki/Images/example_train.png" width="256px">
+<img src="https://github.com/rickyota/CSML/wiki/image/example_train.png" width="256px">
 
 ### Labeled Images
 Labeled images should be contoured binary images of training images. Only completely surrounded regions are used.  
 The images should be binary images. Refer example to ```CSML/data/folder_label/example_label.png```.
 
-<img src="https://github.com/RickyOta/CSML/wiki/Images/example_label.png" width="256px">
+<img src="https://github.com/rickyota/CSML/wiki/image/example_label.png" width="256px">
 
 ### Inference Images
 Inference images should be fluorescent images of embryos like training images. Inference Images whose segmented images you want are set.
 The images can be color images or grayscale images. Refer example to ```CSML/data/folder_label/example_infer.png```.
 
-<img src="https://github.com/RickyOta/CSML/wiki/Images/example_infer.png" width="256px">
+<img src="https://github.com/rickyota/CSML/wiki/image/example_infer.png" width="256px">
 
 ## CSML Application
 
 ### Installation
-Download from [Releases](https://github.com/RickyOta/CSML/releases).
+Download from [Releases](https://github.com/rickyota/CSML/releases).
 
 ### Usage
 1. Launch CSML.exe.
@@ -63,7 +63,7 @@ Please refer to this section if you want to run the codes directly.
 ### Installation
 Download CSML codes directly from github.
 ```
-git clone https://github.com/RickyOta/CSML.git
+git clone https://github.com/rickyota/CSML.git
 ```
 
 ### Usage
